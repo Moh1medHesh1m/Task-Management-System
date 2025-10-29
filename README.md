@@ -170,8 +170,6 @@ The application follows a **three-tier architecture** with clear separation of c
 
 ### Data Flow Pattern
 
-![Data Flow](./docs/images/data-flow-diagram.png)
-
 **Example: Creating a New Task**
 
 ```
