@@ -1,6 +1,5 @@
 # Task Management System
 
-![Project Logo](./docs/images/logo.png)
 
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com)
 [![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com)
